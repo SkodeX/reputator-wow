@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: Reputator
+## Notes: Shows how much reputation each quest gives in WoW Forever, which reputation quests you still have, and your alts' standings. Only shows information, never acts for you.
+## Notes-deDE: Zeigt in WoW Forever, wie viel Ruf jede Quest bringt, welche Ruf-Quests noch offen sind und wo deine Twinks stehen. Zeigt nur an, handelt nie für dich.
+## Author: Gerrit
+## Version: 0.1.0
+## SavedVariables: ReputatorDB
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+## AddonCompartmentFunc: Reputator_OnAddonCompartmentClick
+## X-License: GPL-3.0
+
+Locale.lua
+Data.lua
+Core.lua
+Tooltips.lua
+QuestPanel.lua
+Chat.lua
+UI.lua
